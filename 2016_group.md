@@ -1,0 +1,14 @@
+- Team A
+  - https://github.com/a-rom/gem_team1misson2
+- Team B
+  - https://github.com/minimaru/enpit_weather
+- Team C
+  - https://github.com/a1628nm/Otenki_C
+- Team D
+  - https://github.com/mori07/group_d_2016_gem
+- Team E
+  - https://github.com/a1624/koala_2016_gem
+- Team F
+  - https://github.com/tantan5/z15014am_gem
+- Team G
+  - https://github.com/a1616ts/wsato_gem
